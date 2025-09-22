@@ -110,7 +110,7 @@
           <InArgument x:TypeArguments="x:Int32">20</InArgument>
         </Assign.Value>
       </Assign>
-      <Assign sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_3">
+      <Assign DisplayName="Sum of the 2 Numbers" sap:VirtualizedContainerService.HintSize="434,115" sap2010:WorkflowViewState.IdRef="Assign_3">
         <Assign.To>
           <OutArgument x:TypeArguments="x:Int32">[Sum]</OutArgument>
         </Assign.To>
