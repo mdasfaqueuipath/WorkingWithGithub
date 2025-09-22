@@ -83,7 +83,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence DisplayName="Source Control Home" sap:VirtualizedContainerService.HintSize="468,537" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence DisplayName="Source Control Home" sap:VirtualizedContainerService.HintSize="468,594" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <Sequence.Variables>
         <Variable x:TypeArguments="x:Int32" Name="Sum" />
         <Variable x:TypeArguments="x:Int32" Name="Num1" />
@@ -118,7 +118,7 @@
           <InArgument x:TypeArguments="x:Int32">[Num1+Num2]</InArgument>
         </Assign.Value>
       </Assign>
-      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="434,109" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[Sum.ToString]" />
+      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434,166" sap2010:WorkflowViewState.IdRef="LogMessage_1" Message="[Sum.ToString]" />
     </Sequence>
   </Sequence>
 </Activity>
